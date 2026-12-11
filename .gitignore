@@ -1,0 +1,23 @@
+# Environnements virtuels & Python
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+
+# Données brutes volumineuses (téléchargées via ucimlrepo)
+data/online_retail_raw.csv
+
+# Node / React Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Système & IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.env
